@@ -8,6 +8,7 @@ notebooks
 .bashrc
 .profile
 .wget-hsts
+.gitconfig
 
 */PaxHeader
 */._*
