@@ -1,0 +1,14 @@
+.cache
+.dotnet
+.vscode-server
+notebooks
+
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.wget-hsts
+
+*/PaxHeader
+*/._*
+task*
